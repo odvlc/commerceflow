@@ -699,3 +699,6 @@ deployment, Git initialization/commit or persisted user-data deletion was perfor
   how browser login through Keycloak supplies the token that Cart Service validates and maps to
   the customer UUID. Verify the `CartService` method flow and run `git diff --check`; both passed.
   Documentation-only change; no runtime tests were needed.
+- [x] Save the [AWS migration plan](docs/aws-migration-plan.md). A Python 3 check verified
+  the table of contents, local links and code fences. AWS provisioning and runtime validation
+  remain outside this documentation task. Review the product specification before the RDS pilot.
