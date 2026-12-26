@@ -50,6 +50,7 @@
 
     - [Omit single-item tables of contents](#omit-single-item-tables-of-contents)
     - [Explain OIDC and PKCE](#explain-oidc-and-pkce)
+    - [Frontend E2E guide](#frontend-e2e-guide)
 
 <!-- TOC END -->
 
@@ -702,3 +703,12 @@ deployment, Git initialization/commit or persisted user-data deletion was perfor
 - [x] Save the [AWS migration plan](docs/aws-migration-plan.md). A Python 3 check verified
   the table of contents, local links and code fences. AWS provisioning and runtime validation
   remain outside this documentation task. Review the product specification before the RDS pilot.
+
+### Frontend E2E guide
+
+- [x] Document native and Compose startup, readiness, seed behavior, optional copilot tests and
+  connection failures in the [frontend guide](frontend/README.md#running-e2e-tests).
+  `npm run --prefix frontend test:e2e -- --list` discovered eight tests in two files with defaults,
+  with `E2E_BASE_URL=http://localhost:3000`, and with that URL plus `AI_ENABLED=true`.
+  Python link and contents checks, `bash -n` on guide snippets and `git diff --check` passed.
+  Browser execution against live services remains unverified in this documentation update.
